@@ -62,3 +62,12 @@ main {
   text-decoration: none;
   font-weight: 500;
 }
+ 
+.cart {
+  background: #7c3aed;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+}
