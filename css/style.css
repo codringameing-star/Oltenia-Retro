@@ -10,8 +10,8 @@
 /* 2. Pagina */
 body {
   font-family: "Segoe UI", Arial, sans-serif;
-  background: #0f0fdd;
-  color: #2c11c8;
+  background: #0a0a79;
+  color: #6997d7;
   line-height: 1.6;
 }
  
@@ -25,10 +25,10 @@ main {
   position: sticky;
   top: 0;
   z-index: 1000;  
-  background: #96ed0ae6;
+  background: #370aede6;
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 4px 20px rgb(24, 194, 69);
+  border-bottom: 1px solid rgb(220, 6, 6);
+  box-shadow: 0 4px 20px rgb(133, 26, 26);
 }
  
 .container {
@@ -64,7 +64,7 @@ main {
 }
  
 .cart {
-  background: #7c3aed;
+  background: #89e30b;
   color: #ffffff;
   text-decoration: none;
   padding: 10px 18px;
