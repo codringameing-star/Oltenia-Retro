@@ -1,28 +1,32 @@
-/* style.css · aspectul magazinului PixelStore */
+/* style.css · aspectul magazinului Oltenia Retro */
+ 
 /* 1. Resetul: ștergem spațiile puse automat de browser */
 * {
- margin: 0;
- padding: 0;
- box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+ 
 /* 2. Pagina */
 body {
- font-family: "Segoe UI", Arial, sans-serif;
- background: #0f0f1a;
- color: #ffffff;
- line-height: 1.6;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f0fdd;
+  color: #2c11c8;
+  line-height: 1.6;
 }
-
-
-/* Temporar: pagina e inca scurta, o lungim ca sa putem derula , o stergem la L8. */
+ 
+/* TEMPORAR: pagina e încă scurtă, o lungim ca să putem derula. O ștergem la L8. */
 main {
-    min-height: 1500px;
+  min-height: 1500px;
 }
-
+ 
+/* 3. Bara de sus */
 .navbar {
-    background: rgb(105, 195, 32);
-    border-bottom: 1px solid rgba(255, 255, 0, 0.41);
-    box-shadow: 0 4px 20px rgba(255, 255, 0, 0.41);
-    position: sticky;
-    top: 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;  
+  background: #96ed0ae6;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 20px rgb(24, 194, 69);
 }
