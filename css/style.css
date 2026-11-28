@@ -51,3 +51,14 @@ main {
   font-weight: 800;
   letter-spacing: 0.5px;
 }
+ 
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+ 
+.nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-weight: 500;
+}
