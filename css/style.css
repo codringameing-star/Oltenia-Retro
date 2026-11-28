@@ -61,6 +61,7 @@ main {
   color: rgba(255, 255, 255, 0.75);
   text-decoration: none;
   font-weight: 500;
+  transition: color 0.2s;
 }
  
 .nav-links a:hover {
@@ -74,4 +75,10 @@ main {
   padding: 10px 18px;
   border-radius: 999px;
   font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.cart:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.5);
 }
