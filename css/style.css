@@ -114,8 +114,8 @@ main {
   .menu-btn {
     display: block;
   }
+  .nav-links {
+  display: none;
+}
 }
 
-.nav-links {
-  display none;
-}
