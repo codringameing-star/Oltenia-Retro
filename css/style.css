@@ -99,3 +99,8 @@ main {
   transform: translateY(-2px);
   box-shadow: 0 6px 18px rgba(124, 58, 237, 0.5);
 }
+.menu-btn {
+  background: none;
+  border: 1px solid rgba(rgb(51, 255, 0), green, blue, alpha);
+  color: #ffffff;
+}
