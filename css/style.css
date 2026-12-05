@@ -110,3 +110,12 @@ main {
   cursor: pointer;
   display: none;
 }
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+}
+
+.nav-links {
+  display none;
+}
