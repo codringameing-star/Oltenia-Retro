@@ -50,8 +50,13 @@ main {
   font-size: 22px;
   font-weight: 800;
   letter-spacing: 0.5px;
+  transition: color 0.2s;
 }
 
+.logo:hover {
+  color: #22d3ee;
+}
+ 
 .nav-links {
   display: flex;
   gap: 28px;
